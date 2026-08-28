@@ -7,6 +7,13 @@ return {
     ---@module "fzf-lua"
     ---@type fzf-lua.Config|{}
     ---@diagnostic disable: missing-fields
-    opts = {}
+      opts = {
+        oldfiles = {
+            include_current_session = true,
+            cwd_only = false,
+            stat_file = true,
+            sort_lastused = true,
+        },
+    },
     ---@diagnostic enable: missing-fields
 }
