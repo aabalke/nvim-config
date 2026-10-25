@@ -13,6 +13,7 @@ vim.opt.showcmd = true
 -- use spaces for tabs and other
 vim.opt.tabstop = 4
 vim.opt.shiftwidth = 4
+--vim.opt.softtabstop = 4
 vim.opt.shiftround = true
 vim.opt.expandtab = true
 
@@ -22,7 +23,6 @@ vim.opt.shellcmdflag = '-NoLogo -NoProfile -ExecutionPolicy RemoteSigned -Comman
 vim.opt.shellxquote = ''
 vim.opt.shellpipe = '| Out-File -Encoding UTF8 %s'
 vim.opt.shellredir = '| Out-File -Encoding UTF8 %s'
-
 
 vim.opt.colorcolumn = '81'
 
